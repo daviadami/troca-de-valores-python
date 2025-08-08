@@ -1,0 +1,5 @@
+troca de valores: 20 e 10
+
+
+** Process exited - Return Code: 0 **
+Press Enter to exit terminal
